@@ -44,7 +44,18 @@ ninja.data = [{
               handler: () => {
                 window.location.href = "/external_links/";
               },
-            },{id: "post-climate-and-nature-research-showcase-poster",
+            },{id: "post-onedrive-pal-monitoring-downloads-and-making-backups-reliable",
+        
+          title: "OneDrive Pal: Monitoring Downloads and Making Backups Reliable",
+        
+        description: "Why I built a local macOS dashboard and resumable copier after struggling with OneDrive downloads, storage and failed backups.",
+        section: "Posts",
+        handler: () => {
+          
+            window.location.href = "/blog/2026/onedrive-pal/";
+          
+        },
+      },{id: "post-climate-and-nature-research-showcase-poster",
         
           title: "Climate and Nature Research Showcase Poster",
         
