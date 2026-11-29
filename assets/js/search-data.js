@@ -134,6 +134,11 @@ ninja.data = [{
           description: "Explicit finite-difference heat-conduction solvers, from unstable polar grids to Cartesian masks and JAX-accelerated stencil updates.",
           section: "Projects",handler: () => {
               window.location.href = "/projects/15_heat_transfer_jax/";
+            },},{id: "projects-onedrive-assistant-download-monitoring-amp-robust-copying",
+          title: 'OneDrive Assistant: Download Monitoring &amp;amp; Robust Copying',
+          description: "A local macOS dashboard and resumable, verified copier, built after stalled downloads, storage confusion and repeated failed OneDrive backups.",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/onedrive_pal/";
             },},{id: "projects-project-1",
           title: 'project 1',
           description: "with background image",
